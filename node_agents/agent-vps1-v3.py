@@ -6,6 +6,7 @@ import sqlite3
 import random
 import string
 import uuid
+import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 PORT = 5000
